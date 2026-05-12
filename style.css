@@ -1,0 +1,66 @@
+body{
+    background-color: red;
+}
+.header>h1{
+    display: inline;
+}
+a{
+    color: black;
+    text-decoration: dotted;
+}
+.div{
+    background-color: orangered;
+}
+.header{
+    background-color: orangered;
+}
+.topdeals{
+    display: flex;
+    background-color: purple;
+}
+.topperone,.toppertwo,.topperthree,.topperfour{
+margin: 55px;
+height: max-content;
+width: max-content;
+
+}
+.excellentdeals{
+    display: flex;
+    background-color: pink;
+}
+.topperfive,.toppersix,.topperseven,.toppereight{
+margin: 55px;
+height: max-content;
+width: max-content;
+
+}
+.gooddeals{
+    display: flex;
+    background-color: darkred;
+    
+}
+.toppernine,.topperten,.toppereleone,.toppertwelve{
+    margin: 55px;
+height: max-content;
+width: max-content;
+
+}
+
+.pay{
+    color: green;
+}
+.wrong{
+    color: red;
+}
+.pay:hover{
+    background-color: green;
+    color: white;
+}
+.wrong:hover{
+    background-color: red;
+    color: white;
+}
+.headerimage{
+    width: 100%;
+    height: 500px;
+}
